@@ -6,3 +6,4 @@ multiply=a*b;
 print("The multiplication of",a,"and",b,"is:",multiply)
 divide=a/b;
 print("The division of",a,"and",b,"is:",divide)
+print("The subtraction of",a,"and",b,"is:",a-b)
